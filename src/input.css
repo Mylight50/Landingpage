@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+td, th{
+    @apply px-5
+}
